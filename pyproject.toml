@@ -12,7 +12,7 @@ dependencies = [
     "click>=8.1.7",
     "PyYAML>=6.0.3",
     "toml>=0.10.2",
-    "xmltodict>=1.0.4",
+    "xmltodict>=1.0.6",
 ]
 
 [project.optional-dependencies]
