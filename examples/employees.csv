@@ -1,0 +1,6 @@
+id,name,department,salary,active
+1,Alice Smith,Engineering,120000,true
+2,Bob Johnson,Marketing,85000,true
+3,Charlie Brown,Sales,90000,false
+4,Diana Prince,Management,150000,true
+5,Evan Wright,Engineering,110000,true
